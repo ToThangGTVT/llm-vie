@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Mô hình đã huấn luyện (file lớn) - tạo lại bằng train.py / huan_luyen.py
+checkpoints/
+tom_tat/mo_hinh_tom_tat/
+*.pt
+*.safetensors
+# Dữ liệu Wikipedia - tải lại bằng: python tai_du_lieu.py
+data/wikipedia.txt
